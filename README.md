@@ -9,7 +9,7 @@ A local-first collaborative document editor. You can write offline, sync when yo
 - **Repo:** [github.com/RiteshDev123/CollabDocs-houseofedtech](https://github.com/RiteshDev123/CollabDocs-houseofedtech)
 - **GitHub:** [RiteshDev123](https://github.com/RiteshDev123)
 - **LinkedIn:** [ritesh-c-92276a228](https://www.linkedin.com/in/ritesh-c-92276a228/)
-- **Live:** add your Vercel URL here after deploy
+- **Live:** [add your Vercel URL here after deploy](https://collab-docs-houseofedtech.vercel.app/)
 
 ---
 
