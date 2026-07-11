@@ -1,8 +1,8 @@
 export const AUTHOR = {
-  name: "Ritesh Choudhary",
-  github: "https://github.com/RiteshDev123",
-  linkedin: "https://www.linkedin.com/in/ritesh-c-92276a228/",
-  repo: "https://github.com/RiteshDev123/CollabDocs-houseofedtech",
+  name: "Manish Chouhan",
+  github: "https://github.com/manishdevtech96-lab",
+  linkedin: "https://www.linkedin.com/in/manish-chouhan-5545933a9/",
+  repo: "https://github.com/manishdevtech96-lab/CollabDocs-houseofedtech",
 } as const;
 
 export const LIMITS = {

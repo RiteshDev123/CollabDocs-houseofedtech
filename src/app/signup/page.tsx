@@ -53,7 +53,7 @@ export default function SignupPage() {
             onChange={(e) => setName(e.target.value)}
             className="input w-full"
             autoComplete="name"
-            placeholder="Ritesh Choudhary"
+            placeholder="Manish Chouhan"
           />
         </label>
         <label className="block">

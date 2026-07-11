@@ -33,8 +33,8 @@ describe("sync payload validation", () => {
   it("enforces password length on signup", () => {
     expect(
       signupSchema.safeParse({
-        name: "Ritesh Choudhary",
-        email: "ritesh@example.com",
+        name: "Manish Chouhan",
+        email: "manish@example.com",
         password: "short",
       }).success
     ).toBe(false);

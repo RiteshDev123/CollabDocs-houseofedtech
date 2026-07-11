@@ -2,14 +2,13 @@
 
 House of Edtech — Fullstack Developer Assignment 2 (v2.1)
 
-Built by **Ritesh Choudhary**
+Built by **Manish Chouhan**
 
 A local-first collaborative document editor. You can write offline, sync when you’re back online, resolve conflicts safely, and restore older versions without breaking other collaborators’ work.
 
-- **Repo:** [github.com/RiteshDev123/CollabDocs-houseofedtech](https://github.com/RiteshDev123/CollabDocs-houseofedtech)
-- **GitHub:** [RiteshDev123](https://github.com/RiteshDev123)
-- **LinkedIn:** [ritesh-c-92276a228](https://www.linkedin.com/in/ritesh-c-92276a228/)
-- **Live:** [add your Vercel URL here after deploy](https://collab-docs-houseofedtech.vercel.app/)
+- **Repo:** [https://github.com/manishdevtech96-lab/CollabDocs-houseofedtech](https://github.com/manishdevtech96-lab/CollabDocs-houseofedtech)
+- **GitHub:** [manishdevtech96-lab](https://github.com/manishdevtech96-lab)
+
 
 ---
 
@@ -103,5 +102,5 @@ CI already runs tests, lint, and build on GitHub Actions.
 
 ## Author
 
-**Ritesh Choudhary**  
+**Manish Chouhan**  
 GitHub · LinkedIn · also linked in the app footer
